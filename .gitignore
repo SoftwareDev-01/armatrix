@@ -1,0 +1,21 @@
+# Ignore node_modules in frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Ignore Python specific files in backend
+backend/__pycache__/
+backend/.pytest_cache/
+backend/venv/
+backend/env/
+backend/*.pyc
+
+# Ignore all environment variable files
+**/.env
+**/.env.local
+**/.env.*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
